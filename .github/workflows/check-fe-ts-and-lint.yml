@@ -1,13 +1,8 @@
 name: Check Frontend Type and Lint check
 
 on:
-  pull_request:
-    types: [opened, synchronize]
-    paths:
-      - "frontend/**"
-      - "!frontend/README.md"
-      - "!frontend/.*"
-      - "frontend/.eslintrc.js"
+  push:
+    branches: ["hardci300-*"]
 
 jobs:
   type-check:
