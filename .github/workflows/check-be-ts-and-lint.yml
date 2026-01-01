@@ -1,14 +1,8 @@
 name: "Check Backend PR types and lint"
 
 on:
-  pull_request:
-    types: [opened, synchronize]
-    paths:
-      - "backend/**"
-      - "!backend/README.md"
-      - "!backend/.*"
-      - "backend/.oxlintrc.json"
-      - "backend/.oxfmtrc.json"
+  push:
+    branches: ["hardci300-*"]
 
 jobs:
   type-check:
